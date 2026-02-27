@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --nodefy-blue: #0047FF;
+  --nodefy-dark: #0A0A1A;
+  --nodefy-card: #12122A;
+  --nodefy-border: #1E1E3A;
+  --nodefy-text: #E0E0F0;
+  --nodefy-muted: #8888AA;
+  --nodefy-green: #00D68F;
+  --nodefy-yellow: #FFB800;
+  --nodefy-red: #FF4757;
+  --nodefy-orange: #FF8C42;
+}
+
+body {
+  background: var(--nodefy-dark);
+  color: var(--nodefy-text);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
